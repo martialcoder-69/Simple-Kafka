@@ -1,0 +1,30 @@
+Compiled class files
+
+*.class
+target/
+
+Package Files
+
+*.jar
+*.war
+*.ear
+
+Data / Storage directories (Don't push your hard drive logs!)
+
+simplekafka-data/
+*.log
+*.index
+
+IDE specific files
+
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+OS generated files
+
+.DS_Store
+Thumbs.db
